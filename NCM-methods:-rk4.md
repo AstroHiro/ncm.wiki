@@ -1,3 +1,4 @@
+This software is released under the MIT License, see [here](https://github.com/AstroHiro/ncm/blob/master/README.md#license) for details.
 # rk4
 Computes a state at the next time step by the 4th order Runge-Kutta method.
 ## Parameters
