@@ -1,4 +1,4 @@
-This software is released under the MIT License, see [here](https://github.com/AstroHiro/ncm/blob/master/README.md#license) for details.
+This software is released under the MIT License, Copyright (c) 2020 [Hiroyasu Tsukamoto](https://hirotsukamoto.com/). See [here](https://hirotsukamoto.com/) for details.
 # M2cholM
 Computes cholesky-decomposed optimal contraction metrics obtained by the CV-STEM algorithm.
 ## Objects to be updated
