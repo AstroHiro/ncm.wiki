@@ -1,3 +1,4 @@
+This software is released under the MIT License, see [here](https://github.com/AstroHiro/ncm/blob/master/README.md#license) for details.
 # unifrand2
 Generates a nk-dimensional random point uniformally distributed in a L2-ball of radius d_over.
 ## Parameters
