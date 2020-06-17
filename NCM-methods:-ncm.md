@@ -6,4 +6,4 @@ current state x
 
 ## Returns
 * M : ndarray - (n,n)\
-Neural Contraction Metric (NCM)\
+Neural Contraction Metric (NCM)
