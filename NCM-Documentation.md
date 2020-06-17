@@ -1,19 +1,19 @@
-## NCM Class (classncm.py)
+# NCM Class (classncm.py)
 This class provides several objects and methods for designing an NCM of a given nonliner dynamical system both for state estimation and feedback control. See the [NCM](https://arxiv.org/abs/2006.04361) and the [CV-STEM](https://arxiv.org/abs/2006.04359) pepers for more details.
 ## Methods in NCM class
-* [ncm]() : Computes a Neural Contraction Metric (NCM) M(x) at a current state x.
-* [train]() : Trains a neural network to be used for designing an NCM and returns a Keras neural network model.
-* [cvstem]() : Samples optimal contraction metrics of a given dynamical system in a given state space by the CV-STEM method. These metrics will be used for the neural network training in the train method.
-* [linesearch]() : Finds the optimal contraction rate by line search.
-* [cvstem0]() : Runs one single instance of the CV-STEM algorithm for some given states xs and a given contraction rate alp.
-* [M2cholM]() : Computes cholesky-decomposed optimal contraction metrics obtained by the CV-STEM algorithm.
-* [cholM2M]() : Converts cholesky-decomposed optimal contraction metrics to original form of n by n matrix.
-* [jacobian]() : Compute the Jacobian of a given vector field.
-* [matrix_2bound]() : Computes an approximate upper bound of the induced 2-norm of a given matrix function in a given state space.
-* [dynamics]() : Computes a vector field of a given nonlinear dynamical system with a state feedback input.
-* [rk4]() : Computes a state at the next time step by the 4th order Runge-Kutta method.
-* [unifrand2]() : Generates a nk-dimensional random point uniformally distributed in a L2-ball of radius d_over.
-* [simulation]() : Performs NCM-based estimation or control of a given nonlinear dynamical system and generates figures of simulation results on state and tracking error histories.
+* [ncm](https://github.com/AstroHiro/ncm/wiki/NCM-methods:-ncm) : Computes a Neural Contraction Metric (NCM) M(x) at a current state x.
+* [train](https://github.com/AstroHiro/ncm/wiki/NCM-methods:-train) : Trains a neural network to be used for designing an NCM and returns a Keras neural network model.
+* [cvstem](https://github.com/AstroHiro/ncm/wiki/NCM-methods:-cvstem) : Samples optimal contraction metrics of a given dynamical system in a given state space by the CV-STEM method. These metrics will be used for the neural network training in the train method.
+* [linesearch](https://github.com/AstroHiro/ncm/wiki/NCM-methods:-linesearch) : Finds the optimal contraction rate by line search.
+* [cvstem0](https://github.com/AstroHiro/ncm/wiki/NCM-methods:-cvstem0) : Runs one single instance of the CV-STEM algorithm for some given states xs and a given contraction rate alp.
+* [M2cholM](https://github.com/AstroHiro/ncm/wiki/NCM-methods:-M2cholM) : Computes cholesky-decomposed optimal contraction metrics obtained by the CV-STEM algorithm.
+* [cholM2M](https://github.com/AstroHiro/ncm/wiki/NCM-methods:-cholM2M) : Converts cholesky-decomposed optimal contraction metrics to original form of n by n matrix.
+* [jacobian](https://github.com/AstroHiro/ncm/wiki/NCM-methods:-jacobian) : Compute the Jacobian of a given vector field.
+* [matrix_2bound](https://github.com/AstroHiro/ncm/wiki/NCM-methods:-matrix_2bound) : Computes an approximate upper bound of the induced 2-norm of a given matrix function in a given state space.
+* [dynamics](https://github.com/AstroHiro/ncm/wiki/NCM-methods:-dynamics) : Computes a vector field of a given nonlinear dynamical system with a state feedback input.
+* [rk4](https://github.com/AstroHiro/ncm/wiki/NCM-methods:-rk4) : Computes a state at the next time step by the 4th order Runge-Kutta method.
+* [unifrand2](https://github.com/AstroHiro/ncm/wiki/NCM-methods:-unifrand2) : Generates a nk-dimensional random point uniformally distributed in a L2-ball of radius d_over.
+* [simulation](https://github.com/AstroHiro/ncm/wiki/NCM-methods:-simulation) : Performs NCM-based estimation or control of a given nonlinear dynamical system and generates figures of simulation results on state and tracking error histories.
 ### Parameters in NCM class (n: state dimension and m: measurement or control input dimension)
 * dt : float\
 discrete sampling period of CV-STEM
