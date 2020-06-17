@@ -1,3 +1,4 @@
+This software is released under the MIT License, see [here](https://github.com/AstroHiro/ncm/blob/master/README.md#license) for details.
 # train
 Trains a neural network to be used for designing an NCM and returns a Keras neural network model.
 ## Parameters
