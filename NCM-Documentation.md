@@ -1,5 +1,32 @@
 ## NCM Class (classncm.py)
 This class provides several objects and methods for designing an NCM of a given nonliner dynamical system both for state estimation and feedback control. See the [NCM](https://arxiv.org/abs/2006.04361) and the [CV-STEM](https://arxiv.org/abs/2006.04359) pepers for more details.
+## Methods in NCM class
+* [ncm]()
+Computes a Neural Contraction Metric (NCM) M(x) at a current state x.
+* [train]()
+Computes a Neural Contraction Metric (NCM) M(x) at a current state x.
+* [cvstem]()
+Computes a Neural Contraction Metric (NCM) M(x) at a current state x.
+* [linesearch]()
+Computes a Neural Contraction Metric (NCM) M(x) at a current state x.
+* [cvstem0]()
+Computes a Neural Contraction Metric (NCM) M(x) at a current state x.
+* [M2cholM]()
+Computes a Neural Contraction Metric (NCM) M(x) at a current state x.
+* [cholM2M]()
+Computes a Neural Contraction Metric (NCM) M(x) at a current state x.
+* [jacobian]()
+Computes a Neural Contraction Metric (NCM) M(x) at a current state x.
+* [matrix_2bound]()
+Computes a Neural Contraction Metric (NCM) M(x) at a current state x.
+* [dynamics]()
+Computes a Neural Contraction Metric (NCM) M(x) at a current state x.
+* [rk4]()
+Computes a Neural Contraction Metric (NCM) M(x) at a current state x.
+* [unifrand2]()
+Computes a Neural Contraction Metric (NCM) M(x) at a current state x.
+* [simulation]()
+Computes a Neural Contraction Metric (NCM) M(x) at a current state x.
 ### Parameters in NCM class (n: state dimension and m: measurement or control input dimension)
 * dt : float\
 discrete sampling period of CV-STEM
