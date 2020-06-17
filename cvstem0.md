@@ -1,12 +1,7 @@
-    def cvstem0(self,xs,alp):
-        """
-        Run one single instance of CV-STEM algorithm for given states xs and
-        contration rate alpha
-
-
-        Parameters
-        ----------
-        xs : ndarray - (Ncv,n), where Ncv is # state samples
+# cvstem0
+Runs one single instance of the CV-STEM algorithm for some given states xs and a given contraction rate alp.
+## Parameters
+xs : ndarray - (Ncv,n), where Ncv is # state samples
             state samples for solving CV-STEM
         alp : float
             contraction rate of interest
