@@ -14,7 +14,7 @@ This class provides several objects and methods for designing an NCM of a given 
 * [rk4](https://github.com/AstroHiro/ncm/wiki/NCM-methods:-rk4) : Computes a state at the next time step by the 4th order Runge-Kutta method.
 * [unifrand2](https://github.com/AstroHiro/ncm/wiki/NCM-methods:-unifrand2) : Generates a nk-dimensional random point uniformally distributed in a L2-ball of radius d_over.
 * [simulation](https://github.com/AstroHiro/ncm/wiki/NCM-methods:-simulation) : Performs NCM-based estimation or control of a given nonlinear dynamical system and generates figures of simulation results on state and tracking error histories.
-### Parameters in NCM class (n: state dimension and m: measurement or control input dimension)
+## Parameters in NCM class (n: state dimension and m: measurement or control input dimension)
 * dt : float\
 discrete sampling period of CV-STEM
 * dynamicsf : function - ndarray (n, ) -> (n, )\
@@ -40,7 +40,7 @@ step size of contraction rate alpha for line search in CV-STEM
 * Nls : int, optional, default is 100\
 \# samples to be used for line search in CV-STEM
 
-### Any other objects to be updated in NCM class.
+## Any other objects to be updated in NCM class.
 * n : int\
 state dimension
 * m : int\
