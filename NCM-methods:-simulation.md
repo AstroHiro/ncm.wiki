@@ -1,4 +1,4 @@
-This software is released under the MIT License, see [here](https://github.com/AstroHiro/ncm/blob/master/README.md#license) for details.
+This software is released under the MIT License, Copyright (c) 2020 [Hiroyasu Tsukamoto](https://hirotsukamoto.com/). See [here](https://hirotsukamoto.com/) for details.
 # simulation
 Performs NCM-based estimation or control of a given nonlinear dynamical system and generates figures of simulation results on state and tracking error histories.
 ## Parameters
