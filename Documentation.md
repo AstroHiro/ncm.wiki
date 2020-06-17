@@ -1,4 +1,4 @@
-This software is released under the **MIT License, Copyright (c) 2020 [Hiroyasu Tsukamoto]**. See [here](https://hirotsukamoto.com/) for details.
+This software is released under the **MIT License, Copyright (c) 2020 [Hiroyasu Tsukamoto](https://hirotsukamoto.com/)**. See [here](https://hirotsukamoto.com/) for details.
 # NCM Class (classncm.py)
 This class provides several objects and methods for designing an NCM of a given nonliner dynamical system both for state estimation and feedback control. See the [NCM](https://arxiv.org/abs/2006.04361) and the [CV-STEM](https://arxiv.org/abs/2006.04359) pepers for more details.
 ## Methods in NCM class
