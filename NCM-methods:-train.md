@@ -15,7 +15,7 @@ batch size of NCM training
 proportion of training data used as verification data
 * Patience : int, optional, default is 20\
 \# epochs with no improvement after which training will be stopped
-## Objects to be updatad
+## Objects to be updated
 * model : keras neural net model - ndarray (k,n) -> (k,int(n*(n+1)/2))\
 function that returns cholesky-decomposed approximate optimal contraction metrics (i.e. NCMs) for given k states
 * When iTrain = 0, follwoing objects will also be updated\
