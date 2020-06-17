@@ -1,4 +1,4 @@
-# ncm.train method
+# train
 Trains a neural network to be used for designing an NCM and returns a Keras neural network model.
 ## Parameters
 * iTrain : 1 or 0, optional, default is 1\
