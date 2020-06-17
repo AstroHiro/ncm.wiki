@@ -1,5 +1,5 @@
 ### ncm.simulation method
-Performs NCM-based estimation or control of a given nonlinear dynamical systems and generates state and figures of simulation results on state ant tracking error histories.
+Performs NCM-based estimation or control of a given nonlinear dynamical system and generates figures of simulation results on state ant tracking error histories.
 #### Parameters
 * dt : float\
 simulation time step
