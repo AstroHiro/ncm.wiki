@@ -1,3 +1,4 @@
+This software is released under the MIT License, see [here](https://github.com/AstroHiro/ncm/blob/master/README.md#license) for details.
 # dynamics
 Computes a vector field of a given nonlinear dynamical system with a state feedback input.
 ## Parameters
