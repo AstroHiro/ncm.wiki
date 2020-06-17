@@ -1,4 +1,4 @@
-MIT License
+This software is released under the MIT License, see [here](https://github.com/AstroHiro/ncm/blob/master/README.md#license) for details.
 
 Copyright (c) 2020 Hiroyasu Tsukamoto
 
