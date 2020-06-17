@@ -1,6 +1,6 @@
-### ncm.train method
-This method trains the neural network of NCMs.
-#### Parameters
+# ncm.train method
+Trains a neural network to be used for designing an NCM and returns a Keras neural network model.
+## Parameters
 * iTrain : 1 or 0, optional, default is 1\
 IdXTrain = 1 for training NCM and = 0 for using pretrained NCM
 * Nbatch : int, optional, default is 32\
