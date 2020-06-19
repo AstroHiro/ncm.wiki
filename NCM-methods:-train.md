@@ -1,4 +1,4 @@
-This software is released under the MIT License, Copyright (c) 2020 [Hiroyasu Tsukamoto](https://hirotsukamoto.com/). See [here](https://hirotsukamoto.com/) for details.
+This software is released under the MIT License, Copyright (c) 2020 [Hiroyasu Tsukamoto](https://hirotsukamoto.com/). See [here](https://github.com/AstroHiro/ncm#license) for details.
 # train
 Trains a neural network to be used for designing an NCM and returns a Keras neural network model.
 ## Parameters
