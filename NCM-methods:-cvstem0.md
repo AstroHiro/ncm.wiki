@@ -1,4 +1,4 @@
-This software is released under the MIT License, Copyright (c) 2020 [Hiroyasu Tsukamoto](https://hirotsukamoto.com/). See [here](https://hirotsukamoto.com/) for details.
+This software is released under the MIT License, Copyright (c) 2020 [Hiroyasu Tsukamoto](https://hirotsukamoto.com/). See [here](https://github.com/AstroHiro/ncm#license) for details.
 # cvstem0
 Runs one single instance of the CV-STEM algorithm for some given states xs and a given contraction rate alp.
 ## Parameters
